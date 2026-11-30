@@ -72,7 +72,7 @@
             "title": "Contactformulier",
             "slug": "contact",
             "subtitle": "Keep in touch",
-            "text": "<p>U kunt <a href='mailto:amin@webdevamin.com'>hier</a> klikken om mij een e-mailbericht te sturen via uw standaard e-mailclient, mij <a href='tel:+32470930916'>bellen</a> op +32 470 93 09 16, of vult u de velden hieronder in.</p><p>Liever praten? <a href='?meeting'>Plan een gratis videogesprek</a> op een moment dat u past.</p>"
+            "text": "<p>U kunt <a href='mailto:amin@webdevamin.com'>hier</a> klikken om mij een e-mailbericht te sturen via uw standaard e-mailclient, mij <a href='tel:+32470930916'>bellen</a> op +32 470 93 09 16, of vult u de velden hieronder in.</p><p>Liever praten? <a href='https://cal.com/webdevamin/meeting' target='_blank' rel='noopener noreferrer nofollow'>Plan een gratis videogesprek</a> op een moment dat u past.</p>"
         }
     ]
 }

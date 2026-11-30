@@ -36,12 +36,8 @@
     ],
     "homeLabel": "Webdevamin home",
     "homeLink": "Naar de website",
-    "close": "Venster sluiten",
-    "calendar": {
-        "title": "Agenda om een gratis videogesprek te boeken",
-        "loading": "Agenda laden…",
-        "fallback": "Laadt de agenda niet? Open ze op cal.com"
-    },
+    "button": "Kies een moment",
+    "buttonNote": "De agenda opent in een nieuw tabblad.",
     "privacy": "Je afspraak loopt via Cal.com. Meer info in ons",
     "privacyLink": "privacybeleid",
     "contactText": "Geen moment dat past?",

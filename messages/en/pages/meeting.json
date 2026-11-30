@@ -36,12 +36,8 @@
     ],
     "homeLabel": "Webdevamin home",
     "homeLink": "To the website",
-    "close": "Close window",
-    "calendar": {
-        "title": "Calendar to book a free video call",
-        "loading": "Loading calendar…",
-        "fallback": "Calendar not loading? Open it on cal.com"
-    },
+    "button": "Pick a time",
+    "buttonNote": "The calendar opens in a new tab.",
     "privacy": "Your booking is handled by Cal.com. More info in our",
     "privacyLink": "privacy policy",
     "contactText": "No time that suits you?",

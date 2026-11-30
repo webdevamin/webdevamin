@@ -563,10 +563,10 @@
                     "external": false
                 },
                 {
-                    "href": "/?meeting",
+                    "href": "https://cal.com/webdevamin/meeting",
                     "text": "Plan een videogesprek",
                     "label": "Naar de agenda om een videogesprek te plannen",
-                    "external": false
+                    "external": true
                 }
             ]
         },

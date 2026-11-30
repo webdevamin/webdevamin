@@ -1,10 +1,10 @@
 import Image from 'next/image'
-import { ArrowLeft, Check } from 'lucide-react'
+import { ArrowLeft, ArrowRight, Check } from 'lucide-react'
 import { Link } from '../../../../src/i18n/navigation'
 import { getSocialImageMetadata } from '../../../../utils/social-images';
 import CookieConsent from '../../../../components/CookieConsent'
-import CalBooking from '../../../../components/CalBooking'
 
+const CAL_URL = 'https://cal.com/webdevamin/meeting'
 
 async function getData(locale) {
   const pageData = (await import(`../../../../messages/${locale}/pages/meeting.json`)).default
@@ -54,11 +54,10 @@ export async function generateMetadata({ params }) {
   }
 }
 
-// Like the quote page: only the logo and the calendar, so visitors from a shared link can book right away.
+// Like the quote page: only the logo and one button to the Cal.com calendar, for sharing on social media.
 const MeetingPage = async ({ params }) => {
   const { locale } = await params;
   const { pageData } = await getData(locale)
-  const { calendar } = pageData
 
   return (
     <>
@@ -85,13 +84,13 @@ const MeetingPage = async ({ params }) => {
             ))}
           </ul>
           <div className="mt-8 md:mt-10">
-            <CalBooking
-              title={calendar.title}
-              loadingText={calendar.loading}
-              fallbackText={calendar.fallback}
-            />
+            <a href={CAL_URL} target="_blank" rel="noopener noreferrer nofollow"
+              className="inline-flex min-h-12 w-full items-center justify-center gap-2 rounded border-2 border-dark bg-theme_dark px-8 py-3 font-bold uppercase tracking-wider text-white shadow-bold_r_sm transition-colors hover:bg-theme_darker focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-theme_darker sm:w-auto">
+              {pageData.button}<ArrowRight aria-hidden="true" className="h-5 w-5" />
+            </a>
+            <p className="!mb-0 mt-3 !text-sm text-dark/60">{pageData.buttonNote}</p>
           </div>
-          <div className="mt-6 space-y-2 !text-sm text-dark/70">
+          <div className="mt-10 space-y-2 !text-sm text-dark/70">
             <p className="!mb-0 !text-sm">
               {pageData.contactText}{' '}
               <Link href="/contact" className="font-semibold underline hover:text-theme_dark">{pageData.contactLink}</Link>

@@ -7,7 +7,6 @@ import '../../../styles/globals.scss';
 import PostHogProvider from '../../../components/PostHogProvider';
 import ChatProvider from '../../../components/Chat/ChatProvider';
 import QuoteModal from '../../../components/QuoteModal';
-import MeetingModal from '../../../components/MeetingModal';
 import localFont from 'next/font/local';
 import { headers } from 'next/headers';
 
@@ -65,7 +64,6 @@ export default async function LocaleLayout({ children, params }) {
   const messages = await getMessages();
   const quoteTexts = (await import(`../../../messages/${locale}/quote.json`)).default;
   const chatTexts = (await import(`../../../messages/${locale}/chat.json`)).default;
-  const meetingTexts = (await import(`../../../messages/${locale}/pages/meeting.json`)).default;
 
   return (
     <PostHogProvider>
@@ -74,7 +72,6 @@ export default async function LocaleLayout({ children, params }) {
           <ChatProvider locale={locale} texts={chatTexts}>
             {children}
             <QuoteModal texts={quoteTexts} />
-            <MeetingModal texts={meetingTexts} />
           </ChatProvider>
         </div>
       </NextIntlClientProvider>

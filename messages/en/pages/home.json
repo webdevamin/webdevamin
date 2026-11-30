@@ -436,10 +436,10 @@
                     "external": false
                 },
                 {
-                    "href": "/?meeting",
+                    "href": "https://cal.com/webdevamin/meeting",
                     "text": "Book a video call",
                     "label": "To the calendar to book a video call",
-                    "external": false
+                    "external": true
                 }
             ]
         },
