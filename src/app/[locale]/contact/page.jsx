@@ -89,7 +89,10 @@ const Contact = async ({ params, searchParams }) => {
     const formTexts = {
         name: locale === `en` ? `Name` : `Naam`,
         email: locale === `en` ? `Email address` : `E-mailadres`,
-        message: locale === `en` ? `Your message` : `Uw bericht`,
+        message: locale === `en` ? `What would you like to improve in your business?` : `Wat wilt u verbeteren in uw bedrijf?`,
+        placeholder: locale === `en`
+            ? `What would you like to improve in your business? For example: every evening I spend hours on appointments and quotes. I want to spend less time on paperwork and reply to new customers faster.`
+            : `Wat wilt u verbeteren in uw bedrijf? Bijvoorbeeld: ik ben elke avond bezig met afspraken en offertes. Ik wil minder tijd kwijt zijn aan administratie en sneller reageren op nieuwe klanten.`,
         send: locale === `en` ? `Submit` : `Verzenden`,
     }
 

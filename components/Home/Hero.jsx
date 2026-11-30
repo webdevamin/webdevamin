@@ -4,7 +4,7 @@ import { getJsonString, } from '../../utils/app';
 import { getIconComponent } from '../../utils/iconMapper';
 import Image from 'next/image';
 import Marquee from 'react-fast-marquee';
-import BusinessEnquiry from './BusinessEnquiry';
+import ContactChoice from './ContactChoice';
 
 const Hero = ({ content, socials, locale }) => {
     const { title, subtitle, text, button, img, types, extra } = content;
@@ -31,7 +31,6 @@ const Hero = ({ content, socials, locale }) => {
                             {parsedTitle}
                         </h1>
                     )}
-                    {locale === 'nl' && content.enquiry && <BusinessEnquiry content={content.enquiry} />}
                     <div className={`mb-8 -mx-10 flex items-center 
                 justify-center md:hidden bg-transparent`}>
                         <span className={`flex-1 border-t-[0.5px] border-dark`} />
@@ -82,36 +81,11 @@ const Hero = ({ content, socials, locale }) => {
                         }
                     </Marquee>
                     <div className={`flex flex-col gap-4 lg:flex-row mt-7 lg:mt-10`}>
-                        {locale === 'nl' ? (
-                            <>
-                                {/* Primary CTA: Gratis offerte (keep as is) */}
-                                {button.filter(b => b.href !== '#pricing').slice(0,1).map((btn, i) => (
-                                    <ButtonOne key={`primary-${i}`} href={btn.href} text={btn.text}
-                                        outline={false} noMargin classes={`sm:px-14 md:text-center`} />
-                                ))}
-
-                                {/* Secondary CTA: Bel direct styled like second button */}
-                                <ButtonOne
-                                    href={`tel:+32470930916`}
-                                    text={`Bel direct`}
-                                    outline={true}
-                                    noMargin
-                                    classes={`sm:px-14 md:text-center`}
-                                />
-                            </>
-                        ) : (
-                            // Default (EN): keep existing two buttons as ButtonOne
-                            <>
-                                {button.map((btn, i) => {
-                                    const { href, text } = btn;
-                                    const isOdd = i % 2 !== 0;
-                                    return (
-                                        <ButtonOne key={i} href={href} text={text}
-                                            outline={isOdd} noMargin classes={`sm:px-14 md:text-center`} />
-                                    )
-                                })}
-                            </>
-                        )}
+                        {button.filter(b => b.href !== '#pricing').slice(0, 1).map((btn, i) => (
+                            <ButtonOne key={`primary-${i}`} href={btn.href} text={btn.text}
+                                outline={false} noMargin classes={`sm:px-14 md:text-center`} />
+                        ))}
+                        <ContactChoice content={content.contact} />
                     </div>
                     {locale === 'nl' && (
                         <div className="mt-7 md:mt-10 ml-1.5">

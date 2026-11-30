@@ -162,7 +162,7 @@
             "title": "Freelance Software Developer",
             "subtitle": "Webdevamin",
             "slug": "hero",
-            "text": "Empower your business with state-of-the-art digital solutions, such as websites, web applications, and digital marketing, with a focus on your specific needs, including web design, web development, and more.",
+            "text": "Empower your business with state-of-the-art digital solutions, such as websites, web applications, and digital marketing, with a focus on your specific needs, including web design, web development, and more. Or just tell me what you are struggling with, and I will help you find a solution.",
             "extra": "Also custom-made web applications such as:",
             "button": [
                 {
@@ -170,14 +170,17 @@
                     "text": "Free quote",
                     "label": "To contact page",
                     "external": false
-                },
-                {
-                    "href": "/meeting",
-                    "text": "Book a video call",
-                    "label": "Book a video call",
-                    "external": false
                 }
             ],
+            "contact": {
+                "button": "Contact",
+                "title": "How would you like to reach me?",
+                "call": "Call now",
+                "phone": "+32 470 93 09 16",
+                "message": "Tell me what you need help with",
+                "video": "Book a video call",
+                "close": "Close"
+            },
             "img": {
                 "src": "/images/developer.svg",
                 "alt": "An affordable web designer programming to finish a professional website."
