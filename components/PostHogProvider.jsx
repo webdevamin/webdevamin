@@ -64,6 +64,18 @@ export default function PostHogProvider({ children }) {
     }
   }, [pathname, searchParams, posthogInstance]);
 
+  useEffect(() => {
+    if (!posthogInstance) return;
+    const methods = [['tel:', 'phone'], ['https://wa.me', 'whatsapp'], ['https://cal.com', 'video'], ['mailto:', 'email']];
+    const onClick = (e) => {
+      const href = e.target.closest?.('a[href]')?.getAttribute('href') || '';
+      const method = methods.find(([prefix]) => href.startsWith(prefix))?.[1];
+      if (method) posthogInstance.capture('contact_click', { method, page: window.location.pathname });
+    };
+    document.addEventListener('click', onClick);
+    return () => document.removeEventListener('click', onClick);
+  }, [posthogInstance]);
+
   if ((process.env.NODE_ENV === 'production' || process.env.NEXT_PUBLIC_ENABLE_POSTHOG_DEV === 'true') && posthogInstance && consent === 'enable') {
     return <Provider client={posthogInstance}>{children}</Provider>;
   }

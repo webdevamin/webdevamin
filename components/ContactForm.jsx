@@ -6,6 +6,7 @@ import Alert from './Alert';
 import Turnstile from './Turnstile';
 import { useLocale } from 'next-intl';
 import { Link } from '../src/i18n/navigation';
+import posthog from 'posthog-js';
 
 const getInitForm = (message = '') => {
     return {
@@ -68,7 +69,10 @@ const ContactForm = ({ content, formText, initialMessage = '', businessEnquiry =
         try {
             const res = await fetch(`/api/send`, options);
             initAfterSubmit(res.status, res.ok);
-            if (res.ok) setForm(getInitForm());
+            if (res.ok) {
+                if (posthog.__loaded) posthog.capture('contact_form_sent', { callback: Boolean(businessEnquiry && form.callback), source: businessEnquiry ? 'hero' : 'contact' });
+                setForm(getInitForm());
+            }
         } catch {
             initAfterSubmit(500);
         } finally {

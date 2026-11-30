@@ -172,9 +172,9 @@
                     "external": false
                 },
                 {
-                    "href": "#about",
-                    "text": "Read more",
-                    "label": "To about page",
+                    "href": "/meeting",
+                    "text": "Book a video call",
+                    "label": "Book a video call",
                     "external": false
                 }
             ],
