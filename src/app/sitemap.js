@@ -2,6 +2,8 @@ import blogsEn from '../../messages/en/blogs.json';
 import blogsNl from '../../messages/nl/blogs.json';
 import prijzen from '../../messages/nl/pages/prijzen.json';
 import offerte from '../../messages/nl/pages/offerte.json';
+import meetingEn from '../../messages/en/pages/meeting.json';
+import meetingNl from '../../messages/nl/pages/meeting.json';
 import industriesPage from '../../messages/nl/pages/industries.json';
 import taxi from '../../messages/nl/industries/taxi.json';
 import kapper from '../../messages/nl/industries/kapper.json';
@@ -35,6 +37,8 @@ export default function sitemap() {
     ...blogsNl.map((blog) => blog.seo.canonical),
     prijzen.seo.canonical,
     offerte.seo.canonical,
+    meetingEn.seo.canonical,
+    meetingNl.seo.canonical,
     industriesPage.seo.canonical,
     taxi.seo.canonical,
     kapper.seo.canonical,

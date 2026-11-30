@@ -561,6 +561,12 @@
                     "text": "Neem contact op",
                     "label": "Naar contact pagina",
                     "external": false
+                },
+                {
+                    "href": "/meeting",
+                    "text": "Plan een videogesprek",
+                    "label": "Naar de agenda om een videogesprek te plannen",
+                    "external": false
                 }
             ]
         },

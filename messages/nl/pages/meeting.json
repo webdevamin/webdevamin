@@ -1,0 +1,48 @@
+{
+    "seo": {
+        "title": "Gratis videogesprek plannen | Webdevamin",
+        "description": "Kies zelf een dag en uur voor een gratis videogesprek van 30 minuten over je website of project. Vrijblijvend, op je gsm of computer.",
+        "canonical": "https://webdevamin.com/nl/meeting",
+        "ogTitle": "Plan een gratis videogesprek",
+        "ogDescription": "Kies zelf een moment. 30 minuten, via video, gratis en vrijblijvend.",
+        "keywords": "videogesprek webdesigner, afspraak webdesigner, gratis kennismaking website, website laten maken"
+    },
+    "alternates": [
+        {
+            "href": "https://webdevamin.com/meeting",
+            "hreflang": "x-default"
+        },
+        {
+            "href": "https://webdevamin.com/meeting",
+            "hreflang": "en"
+        },
+        {
+            "href": "https://webdevamin.com/nl/meeting",
+            "hreflang": "nl"
+        }
+    ],
+    "alternateLangs": [
+        {
+            "href": "/meeting",
+            "locale": "en"
+        }
+    ],
+    "heading": "Plan een gratis videogesprek",
+    "intro": "Kies een dag en uur die jou passen. We bespreken je website of idee, en wat de beste aanpak is.",
+    "points": [
+        "30 minuten",
+        "Via video, op je gsm of computer",
+        "Gratis en vrijblijvend"
+    ],
+    "homeLabel": "Webdevamin home",
+    "homeLink": "Naar de website",
+    "calendar": {
+        "title": "Agenda om een gratis videogesprek te boeken",
+        "loading": "Agenda laden…",
+        "fallback": "Laadt de agenda niet? Open ze op cal.com"
+    },
+    "privacy": "Je afspraak loopt via Cal.com. Meer info in ons",
+    "privacyLink": "privacybeleid",
+    "contactText": "Geen moment dat past?",
+    "contactLink": "Stuur me een bericht"
+}

@@ -1,0 +1,48 @@
+{
+    "seo": {
+        "title": "Book a Free Video Call | Webdevamin",
+        "description": "Pick a day and time for a free 30-minute video call about your website or project. No obligation, on your phone or computer.",
+        "canonical": "https://webdevamin.com/meeting",
+        "ogTitle": "Book a free video call",
+        "ogDescription": "Pick a time that suits you. 30 minutes, by video, free and without obligation.",
+        "keywords": "video call web designer, book web designer, free website consultation, web design Belgium"
+    },
+    "alternates": [
+        {
+            "href": "https://webdevamin.com/meeting",
+            "hreflang": "x-default"
+        },
+        {
+            "href": "https://webdevamin.com/meeting",
+            "hreflang": "en"
+        },
+        {
+            "href": "https://webdevamin.com/nl/meeting",
+            "hreflang": "nl"
+        }
+    ],
+    "alternateLangs": [
+        {
+            "href": "/meeting",
+            "locale": "nl"
+        }
+    ],
+    "heading": "Book a free video call",
+    "intro": "Pick a day and time that suits you. We talk about your website or idea, and the best way to go about it.",
+    "points": [
+        "30 minutes",
+        "By video, on your phone or computer",
+        "Free, no obligation"
+    ],
+    "homeLabel": "Webdevamin home",
+    "homeLink": "To the website",
+    "calendar": {
+        "title": "Calendar to book a free video call",
+        "loading": "Loading calendar…",
+        "fallback": "Calendar not loading? Open it on cal.com"
+    },
+    "privacy": "Your booking is handled by Cal.com. More info in our",
+    "privacyLink": "privacy policy",
+    "contactText": "No time that suits you?",
+    "contactLink": "Send me a message"
+}
