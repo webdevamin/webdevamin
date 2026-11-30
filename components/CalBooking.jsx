@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import posthog from 'posthog-js';
 
 const CAL_ORIGIN = 'https://app.cal.com';
+export const CAL_LINK = 'webdevamin/meeting';
 const NAMESPACE = 'meeting';
 
 // Cal.com's official loader: it queues calls until embed.js has loaded.
@@ -38,7 +39,7 @@ function loadCal() {
 }
 
 // Shows the Cal.com booking calendar inline. Cal.com picks the language from the visitor's browser.
-const CalBooking = ({ calLink, title, loadingText, fallbackText, fallbackLink }) => {
+const CalBooking = ({ calLink = CAL_LINK, title, loadingText, fallbackText }) => {
     const container = useRef(null);
     const started = useRef(false);
     const [ready, setReady] = useState(false);
@@ -82,11 +83,11 @@ const CalBooking = ({ calLink, title, loadingText, fallbackText, fallbackLink })
     }, [calLink, title]);
 
     return (
-        <div className="relative min-h-[34rem] overflow-hidden rounded-md border-2 border-dark/10">
+        <div className="relative min-h-[34rem]">
             {!ready && (
                 <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 p-6 text-center">
                     <span role="status" className="block !text-base font-semibold text-dark/60">{loadingText}</span>
-                    <a href={fallbackLink} target="_blank" rel="noopener noreferrer nofollow"
+                    <a href={`https://cal.com/${calLink}`} target="_blank" rel="noopener noreferrer nofollow"
                         className="!text-sm text-dark/60 underline hover:text-theme_dark">
                         {fallbackText}
                     </a>

@@ -563,7 +563,7 @@
                     "external": false
                 },
                 {
-                    "href": "/meeting",
+                    "href": "/?meeting",
                     "text": "Plan een videogesprek",
                     "label": "Naar de agenda om een videogesprek te plannen",
                     "external": false

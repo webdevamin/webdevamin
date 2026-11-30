@@ -36,6 +36,7 @@
     ],
     "homeLabel": "Webdevamin home",
     "homeLink": "Naar de website",
+    "close": "Venster sluiten",
     "calendar": {
         "title": "Agenda om een gratis videogesprek te boeken",
         "loading": "Agenda laden…",

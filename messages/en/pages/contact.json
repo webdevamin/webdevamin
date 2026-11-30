@@ -72,7 +72,7 @@
             "title": "Contact Form",
             "slug": "contact",
             "subtitle": "Keep in touch",
-            "text": "<p>You can <a href='mailto:amin@webdevamin.com'>click here</a> to send me an email message via your standard email client, or fill in the fields below.</p><p>Prefer to talk? <a href='/meeting'>Book a free video call</a> at a time that suits you.</p>"
+            "text": "<p>You can <a href='mailto:amin@webdevamin.com'>click here</a> to send me an email message via your standard email client, or fill in the fields below.</p><p>Prefer to talk? <a href='?meeting'>Book a free video call</a> at a time that suits you.</p>"
         }
     ]
 }

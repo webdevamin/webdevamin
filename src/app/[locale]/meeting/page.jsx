@@ -5,7 +5,6 @@ import { getSocialImageMetadata } from '../../../../utils/social-images';
 import CookieConsent from '../../../../components/CookieConsent'
 import CalBooking from '../../../../components/CalBooking'
 
-const CAL_LINK = 'webdevamin/meeting'
 
 async function getData(locale) {
   const pageData = (await import(`../../../../messages/${locale}/pages/meeting.json`)).default
@@ -87,11 +86,9 @@ const MeetingPage = async ({ params }) => {
           </ul>
           <div className="mt-8 md:mt-10">
             <CalBooking
-              calLink={CAL_LINK}
               title={calendar.title}
               loadingText={calendar.loading}
               fallbackText={calendar.fallback}
-              fallbackLink={`https://cal.com/${CAL_LINK}`}
             />
           </div>
           <div className="mt-6 space-y-2 !text-sm text-dark/70">

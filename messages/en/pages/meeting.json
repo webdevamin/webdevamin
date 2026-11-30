@@ -36,6 +36,7 @@
     ],
     "homeLabel": "Webdevamin home",
     "homeLink": "To the website",
+    "close": "Close window",
     "calendar": {
         "title": "Calendar to book a free video call",
         "loading": "Loading calendar…",

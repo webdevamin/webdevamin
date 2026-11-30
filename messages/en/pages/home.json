@@ -436,7 +436,7 @@
                     "external": false
                 },
                 {
-                    "href": "/meeting",
+                    "href": "/?meeting",
                     "text": "Book a video call",
                     "label": "To the calendar to book a video call",
                     "external": false
