@@ -35,7 +35,7 @@ const QUOTE_LINES = {
  * Sends the request through this site's own tenant ("Own website") in webdevamin.app: a quote request or a contact
  * message. Throws when the tenant did not accept it.
  */
-async function sendViaTenant({ adminUrl, name, email, phone, message, callback, quote }) {
+async function sendViaTenant({ adminUrl, name, email, phone, message, quote }) {
   const [path, body] = quote
     ? ['/api/public/quote-requests', {
       tenantId: ADMIN_TENANT_ID,
@@ -52,7 +52,7 @@ async function sendViaTenant({ adminUrl, name, email, phone, message, callback, 
       tenantId: ADMIN_TENANT_ID,
       type: 'contact',
       // A fixed subject keeps the visitor's name out of the platform's sending log.
-      form: { name, email, ...(phone ? { phone } : {}), subject: callback ? 'Terugbelverzoek website' : 'Contactformulier website', message },
+      form: { name, email, subject: 'Contactformulier website', message },
     }];
   const res = await fetch(`${adminUrl}${path}`, {
     method: 'POST',
@@ -90,7 +90,7 @@ export async function POST(req) {
     let body;
     try { body = JSON.parse(text); } catch { return Response.json({ error: 'Invalid request.' }, { status: 400 }); }
     if (!body || typeof body !== 'object') return Response.json({ error: 'Invalid request.' }, { status: 400 });
-    const { name, email, message = '', website, callback = false, phone = '' } = body;
+    const { name, email, message = '', website, phone = '' } = body;
     const isQuote = body.quote !== undefined;
     const quote = isQuote ? parseQuote(body.quote) : null;
 
@@ -109,12 +109,12 @@ export async function POST(req) {
     }
 
     if (typeof name !== 'string' || typeof email !== 'string' || typeof message !== 'string'
-      || typeof callback !== 'boolean' || typeof phone !== 'string' || phone.length > 40 || (isQuote && !quote)) {
+      || typeof phone !== 'string' || phone.length > 40 || (isQuote && !quote)) {
       return Response.json({ error: 'Please check your details.' }, { status: 400 });
     }
-    // A quote request may leave its phone number empty; the callback form needs one.
-    const cleanPhone = callback || isQuote ? phone.trim() : '';
-    if ((callback || cleanPhone) && (!/^[+0-9(). /-]{5,40}$/.test(cleanPhone) || !/\d/.test(cleanPhone))) {
+    // Only a quote request passes on a phone number, and it may leave it empty.
+    const cleanPhone = isQuote ? phone.trim() : '';
+    if (cleanPhone && (!/^[+0-9(). /-]{5,40}$/.test(cleanPhone) || !/\d/.test(cleanPhone))) {
       return Response.json({ error: 'Please enter your phone number.' }, { status: 400 });
     }
 
@@ -142,7 +142,7 @@ export async function POST(req) {
     if (!adminUrl || !ADMIN_TENANT_ID || !ADMIN_PUBLIC_API_KEY) {
       throw new Error('Admin app email delivery is not configured.');
     }
-    await sendViaTenant({ adminUrl, name: cleanName, email: cleanEmail, phone: cleanPhone, message: cleanMessage, callback, quote });
+    await sendViaTenant({ adminUrl, name: cleanName, email: cleanEmail, phone: cleanPhone, message: cleanMessage, quote });
 
     return Response.json({ message: 'Bedankt! Uw bericht werd successvol verstuurd. Ik hou u zo snel mogelijk op hoogte!' });
   } catch (err) {

@@ -28,7 +28,7 @@ function mockFetch(t) {
     return state;
 }
 
-test('contact, callback and quote requests go through the tenant in webdevamin.app', async t => {
+test('contact and quote requests go through the tenant in webdevamin.app', async t => {
     const state = mockFetch(t);
 
     assert.equal((await POST(request(valid))).status, 200);
@@ -36,16 +36,13 @@ test('contact, callback and quote requests go through the tenant in webdevamin.a
     assert.equal(state.calls[0].headers['x-api-key'], 'wdk_tenant_test');
     assert.deepEqual(state.calls[0].body, { tenantId: 'tenant-1', type: 'contact', form: { name: 'Visitor', email: 'visitor@example.com', subject: 'Contactformulier website', message: valid.message } });
 
-    assert.equal((await POST(request({ ...valid, callback: true, phone: '+32 470 93 09 16' }))).status, 200);
-    assert.equal(state.calls[1].body.form.subject, 'Terugbelverzoek website');
-    assert.equal(state.calls[1].body.form.phone, '+32 470 93 09 16');
-    // Without a callback, a phone number is not passed on.
+    // A contact message never passes on a phone number.
     assert.equal((await POST(request({ ...valid, phone: '+32 470 93 09 16' }))).status, 200);
-    assert.equal(state.calls[2].body.form.phone, undefined);
+    assert.equal(state.calls[1].body.form.phone, undefined);
 
     const quote = { need: 'Een website', budget: 'Tot €75 per maand', package: 'standaard', page: '/nl/prijzen', source: '' };
     assert.equal((await POST(request({ name: 'Visitor', email: 'visitor@example.com', phone: '+32 470 93 09 16', quote }))).status, 200);
-    const sent = state.calls[3];
+    const sent = state.calls[2];
     assert.equal(sent.url, 'https://mail.test/api/public/quote-requests');
     assert.equal(sent.body.tenantId, 'tenant-1');
     assert.equal(sent.body.form.service, 'Een website');
@@ -54,14 +51,14 @@ test('contact, callback and quote requests go through the tenant in webdevamin.a
     assert.match(sent.body.form.message, /Budget: Tot €75 per maand\nPakket: standaard\nPagina: \/nl\/prijzen/);
     assert.doesNotMatch(sent.body.form.message, /Bron/);
     assert.equal((await POST(request({ name: 'Visitor', email: 'visitor@example.com', quote }))).status, 200);
-    assert.equal(state.calls[4].body.form.phone, null);
+    assert.equal(state.calls[3].body.form.phone, null);
 
     // The quote page sends more answers; the visitor's current website is quote.website, not the honeypot.
     const wizard = { need: 'Een nieuwe website', package: 'Premium', price: '€90 per maand', sector: 'Kapper of schoonheidssalon',
         features: 'Klanten boeken online, Automatische e-mails', payment: 'Per maand, alles inbegrepen', timing: 'Zo snel mogelijk',
         company: 'Salon <b>Test</b>', website: 'salontest.be', page: '/nl/offerte', source: 'quote page' };
     assert.equal((await POST(request({ name: 'Visitor', email: 'visitor@example.com', message: 'Graag snel', quote: wizard }))).status, 200);
-    const { form } = state.calls[5].body;
+    const { form } = state.calls[4].body;
     assert.equal(form.service, 'Een nieuwe website');
     assert.match(form.message, /Pakket: Premium\nPrijs: €90 per maand\nSector: Kapper of schoonheidssalon\nWat de website moet kunnen: Klanten boeken online, Automatische e-mails\nBetaling: Per maand, alles inbegrepen\nOnline: Zo snel mogelijk\nBedrijf: Salon Test\nHuidige website: salontest\.be\nPagina: \/nl\/offerte\nBron: quote page\n\nGraag snel$/);
     assert.equal((await POST(request({ name: 'Visitor', email: 'visitor@example.com', quote: { ...wizard, features: 'x'.repeat(300) } }))).status, 200);
@@ -71,8 +68,7 @@ test('contact, callback and quote requests go through the tenant in webdevamin.a
 test('spam and invalid forms never reach webdevamin.app', async t => {
     const state = mockFetch(t);
     const quote = { need: 'Een website', budget: '', package: '', page: '/nl', source: '' };
-    for (const changes of [{ name: ' ' }, { email: 'invalid' }, { message: ' ' }, { callback: true },
-        { callback: true, phone: '-----' }, { callback: true, phone: 'abcde' }, { callback: 'yes' }, { phone: {} },
+    for (const changes of [{ name: ' ' }, { email: 'invalid' }, { message: ' ' }, { phone: {} },
         { quote: 'yes' }, { quote: { ...quote, need: 'x'.repeat(121) } }, { quote: { ...quote, budget: 5 } }, { quote, phone: 'abcde' }]) {
         assert.equal((await POST(request({ ...valid, ...changes }))).status, 400);
     }
