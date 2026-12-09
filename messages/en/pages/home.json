@@ -41,9 +41,9 @@
             "address": {
                 "@type": "PostalAddress",
                 "addressCountry": "BE",
-                "addressLocality": "Bruges",
-                "postalCode": "8310",
-                "streetAddress": "Zuiderakker 18"
+                "addressLocality": "Ostend",
+                "postalCode": "8400",
+                "streetAddress": "Eigen-Haardstraat 39"
             },
             "areaServed": {
                 "@type": "Country",
@@ -69,9 +69,9 @@
                 "address": {
                     "@type": "PostalAddress",
                     "addressCountry": "BE",
-                    "addressLocality": "Bruges",
-                    "postalCode": "8310",
-                    "streetAddress": "Zuiderakker 18"
+                    "addressLocality": "Ostend",
+                    "postalCode": "8400",
+                    "streetAddress": "Eigen-Haardstraat 39"
                 },
                 "image": "https://webdevamin.com/images/ogbanner.png"
             },
@@ -406,24 +406,6 @@
                 {
                     "title": "What if I'm not satisfied?",
                     "description": "At Webdevamin, customer satisfaction is paramount. If you are not satisfied within 30 days after the launch of your website, you can request a full refund. This gives you the opportunity to try the subscription risk-free. After those first 30 days, the subscription runs for at least 12 months from launch and can then be cancelled monthly."
-                }
-            ]
-        },
-        {
-            "title": "Our Location",
-            "subtitle": "Based in Bruges",
-            "slug": "location",
-            "text": "<p>Webdevamin is based in <strong>Bruges</strong>, a city that combines creativity and innovation with centuries-old charm. From here, I develop professional websites and web applications for entrepreneurs throughout Belgium and beyond.</p><p>Whether you're looking for a <strong>web designer in Bruges</strong> or a <strong>freelance web developer</strong> who brings your digital vision to life - I'm ready to realize your project. Feel free to contact me for a personal conversation or a non-binding quote!</p>",
-            "address": "Zuiderakker 18",
-            "city": "8310 Bruges, Belgium",
-            "phone": "+32 470 93 09 16",
-            "email": "amin@webdevamin.com",
-            "button": [
-                {
-                    "href": "/contact",
-                    "text": "Schedule a meeting",
-                    "label": "To contact page",
-                    "external": false
                 }
             ]
         },

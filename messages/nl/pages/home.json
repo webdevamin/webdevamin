@@ -1,10 +1,10 @@
 {
     "seo": {
-        "title": "Website laten maken in Brugge vanaf €50/maand",
-        "description": "Webdesigner in Brugge nodig? Website laten maken vanaf €50/maand, met hosting, onderhoud en SEO. Voor bedrijven in Brugge en West-Vlaanderen. Gratis offerte.",
+        "title": "Website laten maken vanaf €50/maand · Webdesigner actief in Brugge",
+        "description": "Website of webapplicatie laten maken vanaf €50/maand, inclusief hosting, onderhoud en SEO. Ik werk op afstand voor heel België. In Brugge drinken we gerust een koffie.",
         "canonical": "https://webdevamin.com/nl",
-        "ogTitle": "Website laten maken in Brugge vanaf €50/maand",
-        "ogDescription": "Webdesigner in Brugge nodig? Website vanaf €50/maand met hosting, onderhoud en SEO. Voor heel West-Vlaanderen.",
+        "ogTitle": "Website laten maken vanaf €50/maand · Webdesigner actief in Brugge",
+        "ogDescription": "Website of webapplicatie laten maken vanaf €50/maand, inclusief hosting, onderhoud en SEO. Op afstand voor heel België.",
         "image": "https://webdevamin.com/images/home_nl.png"
     },
     "alternates": [
@@ -35,20 +35,28 @@
             "url": "https://webdevamin.com/nl",
             "logo": "https://webdevamin.com/images/logo-512.png",
             "image": "https://webdevamin.com/images/ogbanner-nl.png",
-            "description": "Betaalbare webdesigner in Brugge, gespecialiseerd in zakelijke websites laten maken, inclusief onderhoud en SEO-optimalisatie.",
+            "description": "Webdesigner en developer actief in Brugge. Zakelijke websites vanaf €50/maand, inclusief hosting, onderhoud en SEO, voor bedrijven in heel België.",
             "email": "amin@webdevamin.com",
             "telephone": "+32 470 93 09 16",
             "address": {
                 "@type": "PostalAddress",
                 "addressCountry": "BE",
-                "addressLocality": "Bruges",
-                "postalCode": "8310",
-                "streetAddress": "Zuiderakker 18"
+                "addressLocality": "Oostende",
+                "postalCode": "8400",
+                "streetAddress": "Eigen-Haardstraat 39"
             },
             "areaServed": [
                 {
                     "@type": "City",
                     "name": "Brugge"
+                },
+                {
+                    "@type": "City",
+                    "name": "Oostende"
+                },
+                {
+                    "@type": "City",
+                    "name": "Gent"
                 },
                 {
                     "@type": "AdministrativeArea",
@@ -59,6 +67,11 @@
                     "name": "Belgium"
                 }
             ],
+            "founder": {
+                "@type": "Person",
+                "name": "Amin",
+                "jobTitle": "Webdeveloper"
+            },
             "priceRange": "€€",
             "sameAs": [
                 "https://www.linkedin.com/company/webdevamin",
@@ -79,9 +92,9 @@
                 "address": {
                     "@type": "PostalAddress",
                     "addressCountry": "BE",
-                    "addressLocality": "Bruges",
-                    "postalCode": "8310",
-                    "streetAddress": "Zuiderakker 18"
+                    "addressLocality": "Oostende",
+                    "postalCode": "8400",
+                    "streetAddress": "Eigen-Haardstraat 39"
                 },
                 "telephone": "+32 470 93 09 16",
                 "image": "https://webdevamin.com/images/ogbanner-nl.png"
@@ -90,6 +103,14 @@
                 {
                     "@type": "City",
                     "name": "Brugge"
+                },
+                {
+                    "@type": "City",
+                    "name": "Oostende"
+                },
+                {
+                    "@type": "City",
+                    "name": "Gent"
                 },
                 {
                     "@type": "AdministrativeArea",
@@ -121,7 +142,7 @@
             "mainEntity": [
                 {
                     "@type": "Question",
-                    "name": "Wat kost een website laten maken in Brugge?",
+                    "name": "Wat kost een website laten maken?",
                     "acceptedAnswer": {
                         "@type": "Answer",
                         "text": "Een professionele website laten maken kost bij mij vanaf €50 excl. btw per maand. Domeinnaam, hosting, onderhoud en persoonlijke support zitten in dat bedrag. Met een boekings- of afsprakensysteem betaalt u vanaf €70 per maand. Alle pakketten en een vergelijking met eenmalig betalen staan op de prijzenpagina."
@@ -140,15 +161,15 @@
                     "name": "Kan ik persoonlijk kennismaken?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Zeker. Ik ben gevestigd in Brugge en ontmoet potentiële klanten graag persoonlijk, maar het hoeft niet. We kunnen een koffie drinken of ergens in Brugge afspreken om uw wensen te bespreken, volledig vrijblijvend. Ik trakteer. Liever eerst telefonisch of via mail kennismaken? Dat kan ook."
+                        "text": "Zeker, maar het hoeft niet. Ik werk op afstand, maar spreek graag af in Brugge, Oostende of Gent, of ik kom langs op uw zaak. In Brugge drinken we samen een koffie, volledig vrijblijvend. Ik trakteer. Liever eerst telefonisch, via mail of in een videogesprek kennismaken? Dat kan ook."
                     }
                 },
                 {
                     "@type": "Question",
-                    "name": "Hoe zorg ik dat mijn website goed vindbaar is in Google in Brugge?",
+                    "name": "Hoe zorg ik dat mijn website goed vindbaar is in Google?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "Lokale SEO zit zonder meerprijs in elk pakket. Ik bouw die basis mee in uw website: duidelijke pagina-inhoud, snelle laadtijden, goede metadata, mobiele optimalisatie en teksten die aansluiten bij hoe klanten in Brugge en West-Vlaanderen zoeken. Ik help u ook om uw Google Bedrijfsprofiel goed in te vullen, zodat u in Google Maps verschijnt."
+                        "text": "Lokale SEO zit zonder meerprijs in elk pakket. Ik bouw die basis mee in uw website: duidelijke pagina-inhoud, snelle laadtijden, goede metadata, mobiele optimalisatie en teksten die aansluiten bij hoe klanten in uw regio zoeken. Ik help u ook om uw Google Bedrijfsprofiel goed in te vullen, zodat u in Google Maps verschijnt."
                     }
                 },
                 {
@@ -199,7 +220,7 @@
             "title": "Website Laten Maken in Brugge",
             "subtitle": "Webdevamin",
             "slug": "hero",
-            "text": "Website laten maken in Brugge of elders in West-Vlaanderen? Laat een professionele én betaalbare website op maat bouwen vanaf €50/maand, inclusief hosting, onderhoud en SEO. Vraag nu een gratis offerte aan voor dit abonnement of voor een webapplicatie op maat! Of vertel me gewoon waar u tegenaan loopt, dan denk ik mee over een oplossing.",
+            "text": "Ik ontwikkel websites en webapplicaties op maat die u tijd en stress besparen en meer opleveren. Website laten maken vanaf €50/maand, inclusief hosting, onderhoud en SEO. Op afstand, voor bedrijven in België en daarbuiten.",
             "extra": "Ook op maat gemaakte webapplicaties zoals:",
             "button": [
                 {
@@ -217,7 +238,7 @@
             ],
             "img": {
                 "src": "/images/developer.svg",
-                "alt": "Een betaalbare webdesigner die programmeert om een professionele website af te krijgen."
+                "alt": "Illustratie van een webdeveloper die een website programmeert."
             },
             "types": [
                 "Business website",
@@ -238,10 +259,10 @@
             }
         },
         {
-            "title": "Waarom een website laten maken?",
-            "subtitle": "Voordelen van een professionele website",
+            "title": "Over mij",
+            "subtitle": "Amin, webdeveloper sinds 2020",
             "slug": "about",
-            "text": "<p>Een <strong>zakelijke website</strong> biedt talloze voordelen voor zowel startups als gevestigde ondernemingen. Allereerst straalt het direct professionaliteit en vertrouwen uit, waardoor potentiële klanten eerder geneigd zijn contact op te nemen of een aankoop te doen. Een strategisch ontworpen website verbetert uw vindbaarheid in zoekmachines zoals Google, vooral wanneer deze optimaal is ingericht voor SEO. Het stelt u ook in staat om uw unieke merkidentiteit helder te communiceren en 24/7 bereikbaar te zijn voor klanten, zonder dat u zelf beschikbaar hoeft te zijn. Bovendien helpt een doelgerichte zakelijke website bij het automatiseren van belangrijke processen zoals offerte-aanvragen, klantcommunicatie en online verkoop, wat u op lange termijn aanzienlijk tijd én geld bespaart.</p><p>Bent u op zoek naar een <strong>professionele, zakelijke website op maat</strong>? Dan bent u bij mij aan het juiste adres. Begrijp dat een goede website niet alleen draait om hogere posities in Google, maar vooral om het optimaliseren van uw bedrijfsprocessen en het verhogen van uw omzet. Heeft u een specifiek idee of concept dat uw onderneming kan versterken? Of zoekt u juist deskundig advies over hoe u uw zaak digitaal kunt laten groeien? Laten we <a href='/nl/contact' title='Neem direct contact op met een betaalbare webdesigner'>samen in gesprek gaan</a> en ontdekken welke digitale oplossing perfect bij uw behoeften past! Of bel me maar direct op!</p>",
+            "text": "<p>Ik ben Amin, de persoon achter Webdevamin. Sinds 2020 bouw ik websites en webapplicaties voor bedrijven, eerst als developer in loondienst en sinds 2023 als freelancer. Daarvoor behaalde ik een bachelor in de informatica.</p><p>Bij mij praat u altijd rechtstreeks met de persoon die uw website bouwt. Ik ontwerp, programmeer, host en onderhoud alles zelf. Dat kan in het Nederlands of in het Engels.</p><p>Ik werk op afstand voor bedrijven in heel België. Mijn netwerk zit vooral in Brugge, waar ik onder meer de websites van aannemer William Projecten en isolatiebedrijf Thermogroep maakte. Bekijk ook mijn <a href='/nl/projects' title='Projecten van Webdevamin'>andere projecten</a>. Persoonlijk afspreken kan in Brugge, Oostende of Gent, of ik kom langs op uw zaak. <a href='/nl/contact' title='Neem contact op met Amin'>Laten we kennismaken</a>, of bel me gewoon op.</p>",
             "button": [
                 {
                     "href": "tel:+32470930916",
@@ -250,17 +271,17 @@
                 }
             ],
             "img": {
-                "src": "/images/about-portrait.webp",
-                "width": 1072,
-                "height": 1328,
-                "alt": "Computer met codes om een zakelijke website te ontwikkelen in een donkere omgeving."
+                "src": "/images/projects/williamprojecten.png",
+                "width": 1704,
+                "height": 1200,
+                "alt": "Website van William Projecten, een aannemer uit Brugge, gemaakt door Webdevamin."
             }
         },
         {
-            "title": "Webdesigner in Brugge nodig?",
+            "title": "Zin in een koffie in Brugge?",
             "subtitle": "Laten we kennismaken",
             "slug": "brugge-meetup",
-            "text": "Uw bedrijf in Brugge of ergens in West-Vlaanderen? Ik bouw websites voor ondernemers in heel Brugge en in Damme, Oostkamp, Beernem en Zedelgem. Laten we samen een koffie drinken en bespreken wat uw bedrijf online kan bereiken. Geen verplichtingen, geen salespraatje. Ik trakteer.",
+            "text": "Mijn netwerk zit vooral in Brugge en omgeving, dus daar spreek ik het liefst af. Zit uw bedrijf in Brugge, Damme, Oostkamp, Beernem of Zedelgem? Dan drinken we samen een koffie en bespreken we wat uw bedrijf online kan bereiken. Geen verplichtingen, geen salespraatje. Ik trakteer. Elders in België? Dan spreken we af in Oostende of Gent, kom ik langs op uw zaak of plannen we een videogesprek.",
             "button": [
                 {
                     "href": "/contact",
@@ -274,7 +295,7 @@
             "title": "Mijn Diensten",
             "subtitle": "Wat ik aanbied",
             "slug": "services",
-            "text": "<p>Op maat gemaakte digitale oplossingen die perfect aansluiten bij uw zakelijke behoeften. Van elegante ontwerpen tot geavanceerde ontwikkeling. Of u nu op zoek bent naar een <strong>freelance webdesigner</strong>, een <strong>betaalbare webdesigner</strong> of een ervaren <strong>software ontwikkelaar</strong>, bij mij bent u aan het juiste adres.</p><p>Heeft u een taxibedrijf, kapsalon of restaurant? Voor die sectoren zijn er pakketten met een boekings-, afspraken- of reservatiesysteem: een <a href='/nl/industry/taxi-website-laten-maken' title='Taxi website laten maken'>taxi website laten maken</a>, een <a href='/nl/industry/kapper-website-laten-maken' title='Website kapper of kapsalon laten maken'>website voor uw kapsalon</a> of een <a href='/nl/industry/restaurant-website-laten-maken' title='Restaurant en horeca website laten maken'>restaurant of horeca website</a>. Voert u isolatiewerken uit? Bekijk de <a href='/nl/industry/isolatiebedrijf-website-laten-maken' title='Website laten maken voor isolatiebedrijf'>website voor isolatiebedrijven</a>. Bent u aannemer of heeft u een bouwbedrijf? Dan is er de <a href='/nl/industry/aannemer-website-laten-maken' title='Aannemer website laten maken'>website voor aannemers en bouwbedrijven</a>. Alle pakketten naast elkaar vindt u bij <a href='/nl/industry' title='Website laten maken per sector'>websites per sector</a>.</p><p>Kortom: digitale oplossingen die tijd en kosten besparen én uw omzet verhogen.</p>",
+            "text": "<p>Op maat gemaakte digitale oplossingen die perfect aansluiten bij uw zakelijke behoeften. Van elegante ontwerpen tot geavanceerde ontwikkeling. Of u nu een freelance webdesigner, een betaalbare webdesigner of een ervaren software ontwikkelaar zoekt, bij mij bent u aan het juiste adres.</p><p>Heeft u een taxibedrijf, kapsalon of restaurant? Voor die sectoren zijn er pakketten met een boekings-, afspraken- of reservatiesysteem: een <a href='/nl/industry/taxi-website-laten-maken' title='Taxi website laten maken'>taxi website laten maken</a>, een <a href='/nl/industry/kapper-website-laten-maken' title='Website kapper of kapsalon laten maken'>website voor uw kapsalon</a> of een <a href='/nl/industry/restaurant-website-laten-maken' title='Restaurant en horeca website laten maken'>restaurant of horeca website</a>. Voert u isolatiewerken uit? Bekijk de <a href='/nl/industry/isolatiebedrijf-website-laten-maken' title='Website laten maken voor isolatiebedrijf'>website voor isolatiebedrijven</a>. Bent u aannemer of heeft u een bouwbedrijf? Dan is er de <a href='/nl/industry/aannemer-website-laten-maken' title='Aannemer website laten maken'>website voor aannemers en bouwbedrijven</a>. Alle pakketten naast elkaar vindt u bij <a href='/nl/industry' title='Website laten maken per sector'>websites per sector</a>.</p><p>Kortom: digitale oplossingen die tijd en kosten besparen én uw omzet verhogen.</p>",
             "services": [
                 {
                     "type": "webdesign",
@@ -313,7 +334,7 @@
             "subtitle": "Alles in één pakket vanaf €50/maand",
             "slug": "why-all-in-one",
             "layout": "reversed",
-            "text": "<p>Een goedkope website hoeft er niet goedkoop uit te zien. Een <strong>All-in-one Website Pakket</strong> vanaf €50/maand biedt alles wat u nodig heeft voor een professionele online aanwezigheid, zonder het gedoe van verschillende leveranciers. Als <strong>betaalbare webdesigner en developer</strong> bied ik een complete oplossing: van een <strong>zakelijke website op maat</strong> tot hosting, onderhoud en aanpassingen wanneer u die nodig heeft.</p><p>Hiermee krijgt u een professionele website die altijd up-to-date blijft en naadloos aansluit bij uw merk en doelgroep. Eén aanspreekpunt, één transparante prijs. En volledige gemoedsrust.</p><p>Ondernemers besparen gemiddeld 20% van hun tijd omdat ze zich niet meer hoeven bezig te houden met het controleren en betalen van facturen, of zich zorgen te maken over een verouderde website. Geen stress meer over onderhoud of contact zoeken met verschillende leveranciers. <strong>Alles wordt door mij geregeld</strong>!</p>",
+            "text": "<p>Een goedkope website hoeft er niet goedkoop uit te zien. Een <strong>All-in-one Website Pakket</strong> vanaf €50/maand biedt alles wat u nodig heeft voor een professionele online aanwezigheid, zonder het gedoe van verschillende leveranciers. Als betaalbare webdesigner en developer bied ik een complete oplossing: van een zakelijke website op maat tot hosting, onderhoud en aanpassingen wanneer u die nodig heeft.</p><p>Hiermee krijgt u een professionele website die altijd up-to-date blijft en naadloos aansluit bij uw merk en doelgroep. Eén aanspreekpunt, één transparante prijs. En volledige gemoedsrust.</p><p>Facturen van verschillende leveranciers, een verouderde website of een update die iets kapotmaakt: daar hoeft u zich niet meer mee bezig te houden. <strong>Alles wordt door mij geregeld</strong>.</p>",
             "button": [
                 {
                     "href": "#pricing",
@@ -323,17 +344,17 @@
                 }
             ],
             "img": {
-                "src": "/images/why-portrait.webp",
-                "width": 1088,
-                "height": 1344,
-                "alt": "Werkruimte van een betaalbare webdesigner met code en software open voor het ontwikkelen van een professionele website op maat."
+                "src": "/images/projects/thermogroep.png",
+                "width": 1704,
+                "height": 1200,
+                "alt": "Website van Thermogroep, een isolatiebedrijf uit Brugge, gemaakt door Webdevamin."
             }
         },
         {
             "title": "Projecten",
             "subtitle": "",
             "slug": "projects",
-            "text": "<p>Laat je inspireren door afgeronde projecten: van strakke <strong>zakelijke websites</strong> tot <strong>geavanceerde webapplicaties</strong>. Met een oog voor optimale snelheid en SEO, zodat jouw online succes gegarandeerd is.</p>",
+            "text": "<p>Laat je inspireren door afgeronde projecten: van strakke zakelijke websites tot geavanceerde webapplicaties. Telkens met aandacht voor snelheid en SEO, zodat ze snel laden en goed gevonden worden.</p>",
             "button": [
                 {
                     "href": "/projects",
@@ -427,7 +448,7 @@
             "title": "Beoordelingen",
             "subtitle": "klantenreviews",
             "slug": "testimonials",
-            "text": "<p>Uiterst tevreden klanten van over de hele wereld. Wensen vertalen naar digitale oplossingen op maat. Voor meer reviews, check mijn <a href='https://goo.gl/maps/pGNDw5zoLZJUtWh1A' target='_blank' rel='noopener noreferrer nofollow'>Google Bedrijfsprofiel</a>.</p>",
+            "text": "<p>Wat klanten over mijn werk zeggen. Voor meer reviews, check mijn <a href='https://goo.gl/maps/pGNDw5zoLZJUtWh1A' target='_blank' rel='noopener noreferrer nofollow'>Google Bedrijfsprofiel</a>.</p>",
             "testimonials": [
                 {
                     "letter": "L",
@@ -467,7 +488,7 @@
             "text": "Hieronder vindt u een lijst met veelgestelde vragen over een website laten maken. Als u een andere vraag heeft, aarzel dan niet om contact met mij op te nemen.",
             "items": [
                 {
-                    "title": "Wat kost een website laten maken in Brugge?",
+                    "title": "Wat kost een website laten maken?",
                     "description": "Een professionele website laten maken kost bij mij vanaf <strong>€50 excl. btw per maand</strong>. <strong>Domeinnaam, hosting, onderhoud en persoonlijke support</strong> zitten in dat bedrag. Met een boekings- of afsprakensysteem betaalt u vanaf €70 per maand. Alle pakketten en een vergelijking met eenmalig betalen staan op de <a href='/nl/prijzen' title='Wat kost een website laten maken?'>prijzenpagina</a>."
                 },
                 {
@@ -476,11 +497,11 @@
                 },
                 {
                     "title": "Kan ik persoonlijk kennismaken?",
-                    "description": "Zeker. Ik ben gevestigd in Brugge en ontmoet potentiële klanten graag persoonlijk, maar het hoeft niet. We kunnen een koffie drinken of ergens in Brugge afspreken om uw wensen te bespreken, volledig vrijblijvend. <strong>Ik trakteer</strong>. Liever eerst telefonisch of via mail kennismaken? Dat kan ook."
+                    "description": "Zeker, maar het hoeft niet. Ik werk op afstand, maar spreek graag af in Brugge, Oostende of Gent, of ik kom langs op uw zaak. In Brugge drinken we samen een koffie, volledig vrijblijvend. <strong>Ik trakteer</strong>. Liever eerst telefonisch, via mail of in een videogesprek kennismaken? Dat kan ook."
                 },
                 {
-                    "title": "Hoe zorg ik dat mijn website goed vindbaar is in Google in Brugge?",
-                    "description": "<strong>Lokale SEO</strong> zit zonder meerprijs in elk pakket. Ik bouw die basis mee in uw website: duidelijke pagina-inhoud, snelle laadtijden, goede metadata, mobiele optimalisatie en teksten die aansluiten bij hoe klanten in Brugge en West-Vlaanderen zoeken. Ik help u ook om uw Google Bedrijfsprofiel goed in te vullen, zodat u in Google Maps verschijnt."
+                    "title": "Hoe zorg ik dat mijn website goed vindbaar is in Google?",
+                    "description": "<strong>Lokale SEO</strong> zit zonder meerprijs in elk pakket. Ik bouw die basis mee in uw website: duidelijke pagina-inhoud, snelle laadtijden, goede metadata, mobiele optimalisatie en teksten die aansluiten bij hoe klanten in uw regio zoeken. Ik help u ook om uw Google Bedrijfsprofiel goed in te vullen, zodat u in Google Maps verschijnt."
                 },
                 {
                     "title": "Ik heb al een bestaande website. Kan ik overstappen naar jullie website?",
@@ -501,24 +522,6 @@
                 {
                     "title": "Wat als ik niet tevreden ben?",
                     "description": "Bij Webdevamin staat klanttevredenheid voorop. Als u binnen 30 dagen na de lancering van uw website niet tevreden bent, kunt u een verzoek indienen voor een volledige terugbetaling. Dit geeft u de kans om het abonnement risicoloos uit te proberen. Na die eerste 30 dagen loopt het abonnement minstens 12 maanden vanaf de lancering, daarna is het maandelijks opzegbaar."
-                }
-            ]
-        },
-        {
-            "title": "Onze Locatie",
-            "subtitle": "Gevestigd in Brugge",
-            "slug": "location",
-            "text": "<p>Wij zijn gevestigd in een inspirerende omgeving, ongeacht of u in <strong>Brugge, West-Vlaanderen</strong> of over de hele wereld werkt. Vanuit deze creatieve en innovatieve context ontwikkel ik professionele websites en webapplicaties voor ondernemers over heel België en daarbuiten. </p><p>Of u nu op zoek bent naar een <strong>webdesigner</strong> of een <strong>freelance webontwikkelaar</strong> - ik sta klaar om uw project te realiseren. Neem gerust contact op voor een persoonlijk gesprek of een vrijblijvende offerte!</p>",
-            "address": "Zuiderakker 18",
-            "city": "8310 Brugge, België",
-            "phone": "+32 470 93 09 16",
-            "email": "amin@webdevamin.com",
-            "button": [
-                {
-                    "href": "/contact",
-                    "text": "Plan een afspraak",
-                    "label": "Naar contact pagina",
-                    "external": false
                 }
             ]
         },

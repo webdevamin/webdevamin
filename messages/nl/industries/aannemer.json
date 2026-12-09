@@ -32,15 +32,15 @@
             "url": "https://webdevamin.com/nl",
             "logo": "https://webdevamin.com/images/logo-512.png",
             "image": "https://webdevamin.com/social-cards/nl--industry--aannemer-website-laten-maken/opengraph-image",
-            "description": "Webontwikkelaar uit Brugge. Websites voor aannemers en bouwbedrijven vanaf €50 per maand excl. btw, met realisaties, offerteformulier, hosting, domeinnaam, onderhoud en support.",
+            "description": "Webontwikkelaar actief in Brugge. Websites voor aannemers en bouwbedrijven vanaf €50 per maand excl. btw, met realisaties, offerteformulier, hosting, domeinnaam, onderhoud en support.",
             "email": "amin@webdevamin.com",
             "telephone": "+32470930916",
             "address": {
                 "@type": "PostalAddress",
                 "addressCountry": "BE",
-                "addressLocality": "Brugge",
-                "postalCode": "8310",
-                "streetAddress": "Zuiderakker 18"
+                "addressLocality": "Oostende",
+                "postalCode": "8400",
+                "streetAddress": "Eigen-Haardstraat 39"
             },
             "areaServed": {
                 "@type": "Country",
@@ -194,7 +194,7 @@
             "slug": "why-all-in-one",
             "title": "U staat op de werf. Ik onderhoud uw website.",
             "subtitle": "Eén aanspreekpunt voor uw website",
-            "text": "<p>Naast de bouw van uw website regel ik de hosting, de domeinnaam en de technische updates. Nieuwe werffoto's, een extra dienst of een ander telefoonnummer? U stuurt het door, ik pas het aan.</p><p>Ik ben Amin, <a href='/nl' title='Website laten maken in Brugge'>webontwikkelaar in Brugge</a>. U bespreekt alles rechtstreeks met de persoon die uw website bouwt. Voor Thermogroep, een isolatiebedrijf uit Brugge, maakte ik bijvoorbeeld een website met een eigen pagina per isolatiewerk. Meer voorbeelden vindt u bij <a href='/nl/projects' title='Gerealiseerde websites van Webdevamin'>mijn projecten</a>.</p><p>Bij een webbureau betaalt u voor een website met een paar pagina's meestal eenmalig enkele honderden tot duizenden euro, plus hosting en onderhoud. Bij mij start het vanaf <strong>€50 per maand excl. btw</strong>.</p>",
+            "text": "<p>Naast de bouw van uw website regel ik de hosting, de domeinnaam en de technische updates. Nieuwe werffoto's, een extra dienst of een ander telefoonnummer? U stuurt het door, ik pas het aan.</p><p>Ik ben Amin, <a href='/nl' title='Website laten maken'>webontwikkelaar actief in Brugge</a>. U bespreekt alles rechtstreeks met de persoon die uw website bouwt. Voor Thermogroep, een isolatiebedrijf uit Brugge, maakte ik bijvoorbeeld een website met een eigen pagina per isolatiewerk. Meer voorbeelden vindt u bij <a href='/nl/projects' title='Gerealiseerde websites van Webdevamin'>mijn projecten</a>.</p><p>Bij een webbureau betaalt u voor een website met een paar pagina's meestal eenmalig enkele honderden tot duizenden euro, plus hosting en onderhoud. Bij mij start het vanaf <strong>€50 per maand excl. btw</strong>.</p>",
             "img": {
                 "src": "/images/projects/thermogroep-project.png",
                 "alt": "Website van isolatiebedrijf Thermogroep uit Brugge op desktop, laptop en gsm, gebouwd en onderhouden door Webdevamin.",

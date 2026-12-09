@@ -12,7 +12,6 @@ import PricingSection from '../../../components/Home/Pricing'
 import BlockAccordion from '../../../components/Blocks/BlockAccordion'
 import Services from '../../../components/Home/Services'
 import CallToAction from '../../../components/Home/CallToAction'
-import Location from '../../../components/Location/Location'
 import OneTimePayment from '../../../components/Home/OneTimePayment'
 import { notFound } from 'next/navigation'
 import { routing } from '../../i18n/routing'
@@ -102,7 +101,6 @@ const Index = async ({ params }) => {
 
   const { alternateLangs, blocks } = pageData;
   const whyAllInOne = blocks.find(block => block.slug === `why-all-in-one`);
-  const location = locale === 'nl' ? blocks.find(block => block.slug === 'location') : null;
   const bruggeMeetup = locale === 'nl' ? blocks.find(block => block.slug === 'brugge-meetup') : null;
   const oneTimePayment = blocks.find(block => block.slug === `pricing`)?.oneTimePayment;
 
@@ -129,11 +127,6 @@ const Index = async ({ params }) => {
         <BorderedSection>
           <Blogs content={blocks.find(block => block.slug === `blogs`)} data={blogsData} />
         </BorderedSection>
-        {location && (
-          <BorderedSection>
-            <Location content={location} />
-          </BorderedSection>
-        )}
         {/* De wrappers met lg:mt-20 heffen de negatieve bovenmarge van CallToAction op, want de sectie erboven eindigt met vaste padding. */}
         {bruggeMeetup && (
           <div className="lg:mt-20">

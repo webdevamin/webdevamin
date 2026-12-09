@@ -36,9 +36,9 @@
             "address": {
                 "@type": "PostalAddress",
                 "addressCountry": "BE",
-                "addressLocality": "Brugge",
-                "postalCode": "8310",
-                "streetAddress": "Zuiderakker 18"
+                "addressLocality": "Oostende",
+                "postalCode": "8400",
+                "streetAddress": "Eigen-Haardstraat 39"
             },
             "areaServed": [
                 {
@@ -348,7 +348,7 @@
                 },
                 {
                     "title": "Werkt dit ook voor taxibedrijven in Nederland?",
-                    "description": "Ja, ook taxibedrijven in Nederland en Luxemburg kunnen bij mij terecht. Ik werk vanuit Brugge, maar het kennismakingsgesprek en de opvolging gaan net zo goed via telefoon of video."
+                    "description": "Ja, ook taxibedrijven in Nederland en Luxemburg kunnen bij mij terecht. Ik werk op afstand en ben actief in Brugge, maar het kennismakingsgesprek en de opvolging gaan net zo goed via telefoon of video."
                 },
                 {
                     "title": "Ik start net een taxibedrijf. Kan ik al een website laten maken?",
