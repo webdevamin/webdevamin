@@ -5,7 +5,10 @@
         "canonical": "https://webdevamin.com/nl",
         "ogTitle": "Website laten maken vanaf €50/maand · Webdesigner actief in Brugge",
         "ogDescription": "Website of webapplicatie laten maken vanaf €50/maand, inclusief hosting, onderhoud en SEO. Op afstand voor heel België.",
-        "image": "https://webdevamin.com/images/home_nl.png"
+        "image": "https://webdevamin.com/images/home_nl.png",
+        "socialImage": {
+            "title": "Website laten maken vanaf €50/maand"
+        }
     },
     "alternates": [
         {
