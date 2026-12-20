@@ -1,7 +1,7 @@
 'use client';
 
 import { useId, useRef } from 'react';
-import { CalendarDays, Mail, Phone, X } from 'lucide-react';
+import { Mail, Phone, X } from 'lucide-react';
 import ButtonOne from '../Buttons/ButtonOne';
 import { Link } from '../../src/i18n/navigation';
 
@@ -46,10 +46,6 @@ const ContactChoice = ({ content }) => {
                         <Mail aria-hidden="true" className={iconClass} />
                         {content.message}
                     </Link>
-                    <a href="https://cal.com/webdevamin/meeting" target="_blank" rel="noopener noreferrer nofollow" className={optionClass}>
-                        <CalendarDays aria-hidden="true" className={iconClass} />
-                        {content.video}
-                    </a>
                 </div>
             </dialog>
         </>

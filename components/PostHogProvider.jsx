@@ -66,7 +66,7 @@ export default function PostHogProvider({ children }) {
 
   useEffect(() => {
     if (!posthogInstance) return;
-    const methods = [['tel:', 'phone'], ['https://wa.me', 'whatsapp'], ['https://cal.com', 'video'], ['mailto:', 'email']];
+    const methods = [['tel:', 'phone'], ['https://wa.me', 'whatsapp'], ['mailto:', 'email']];
     const onClick = (e) => {
       const href = e.target.closest?.('a[href]')?.getAttribute('href') || '';
       const method = methods.find(([prefix]) => href.startsWith(prefix))?.[1];

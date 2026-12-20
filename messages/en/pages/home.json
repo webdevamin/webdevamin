@@ -178,7 +178,6 @@
                 "call": "Call now",
                 "phone": "+32 470 93 09 16",
                 "message": "Tell me what you need help with",
-                "video": "Book a video call",
                 "close": "Close"
             },
             "img": {
@@ -419,12 +418,6 @@
                     "text": "Contact us",
                     "label": "To contact page",
                     "external": false
-                },
-                {
-                    "href": "https://cal.com/webdevamin/meeting",
-                    "text": "Book a video call",
-                    "label": "To the calendar to book a video call",
-                    "external": true
                 }
             ]
         },

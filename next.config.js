@@ -48,16 +48,26 @@ const nextConfig = {
         destination: '/nl/offerte',
         permanent: false,
       },
-      // Short link to the Cal.com booking calendar, for sharing.
+      // Old booking links, now to the contact page.
       {
         source: '/afspraak',
-        destination: 'https://cal.com/webdevamin/meeting',
+        destination: '/nl/contact',
         permanent: false,
       },
       {
         source: '/afspraak/',
-        destination: 'https://cal.com/webdevamin/meeting',
+        destination: '/nl/contact',
         permanent: false,
+      },
+      {
+        source: '/meeting',
+        destination: '/contact',
+        permanent: true,
+      },
+      {
+        source: '/nl/meeting',
+        destination: '/nl/contact',
+        permanent: true,
       },
     ];
   },
