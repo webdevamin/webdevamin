@@ -28,6 +28,11 @@ const Header = ({ pages, alternateLangs, locales, heroBannerData }) => {
         }
     }, []);
 
+    // The root layout keeps its first lang value when a visitor switches language without a full page load.
+    useEffect(() => {
+        document.documentElement.lang = locale;
+    }, [locale]);
+
     const hideAlert = () => {
         setIsAlertVisible(false);
         try {
@@ -60,8 +65,8 @@ const Header = ({ pages, alternateLangs, locales, heroBannerData }) => {
 
         return (
             <div className={mobile
-                ? 'mt-2 flex items-center gap-2 pt-3 md:hidden px-3'
-                : 'hidden items-center justify-end gap-2 md:flex'}
+                ? 'mt-2 flex items-center gap-2 pt-3 lg:hidden px-3'
+                : 'hidden items-center justify-end gap-2 lg:flex'}
             >
                 {alternateLangs.map((alternateLang) => {
                     const { href, locale: alternateLocale } = alternateLang;
@@ -114,7 +119,7 @@ const Header = ({ pages, alternateLangs, locales, heroBannerData }) => {
                 </div>
             )}
 
-            <nav className="relative mx-auto grid max-w-8xl grid-cols-[auto_auto] items-center justify-between px-4 py-4 md:grid-cols-[auto_1fr_auto] lg:px-16">
+            <nav className="relative mx-auto grid max-w-8xl grid-cols-[auto_auto] items-center justify-between px-4 py-4 lg:grid-cols-[auto_1fr_auto] lg:px-8 xl:px-16">
                 <div className="flex justify-start">
                     <Link href="/" onClick={closeNavigation} aria-label="Webdevamin home" className="flex items-end gap-2">
                         <Image
@@ -130,7 +135,7 @@ const Header = ({ pages, alternateLangs, locales, heroBannerData }) => {
                     </Link>
                 </div>
 
-                <div className="flex items-center gap-3 md:hidden">
+                <div className="flex items-center gap-3 lg:hidden">
                     {quoteLink}
                     <button
                         type="button"
@@ -144,7 +149,7 @@ const Header = ({ pages, alternateLangs, locales, heroBannerData }) => {
                 </div>
 
                 <div
-                    className={`${isMenuOpen ? 'flex' : 'hidden'} absolute left-0 right-0 top-full flex-col gap-1 border-t border-dark border-opacity-10 bg-light px-4 pb-5 pt-3 shadow-lg md:static md:flex md:flex-row md:items-center md:justify-center md:gap-6 lg:gap-8 md:border-0 md:bg-transparent md:p-0 md:shadow-none xl:gap-10`}
+                    className={`${isMenuOpen ? 'flex' : 'hidden'} absolute left-0 right-0 top-full flex-col gap-1 border-t border-dark border-opacity-10 bg-light px-4 pb-5 pt-3 shadow-lg lg:static lg:flex lg:flex-row lg:items-center lg:justify-center lg:gap-6 lg:border-0 lg:bg-transparent lg:p-0 lg:shadow-none xl:gap-10`}
                 >
                     {nonHiddenPages.map((page, index) => {
                         const { href, title, subs } = page;
@@ -162,17 +167,17 @@ const Header = ({ pages, alternateLangs, locales, heroBannerData }) => {
                                     <button
                                         type="button"
                                         onClick={() => setOpenDropdownIndex(isOpen ? null : index)}
-                                        className="flex w-full items-center justify-between gap-2 rounded px-3 py-3 text-left font-semibold text-dark transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-theme_darker [@media(hover:hover)]:hover:text-theme md:w-auto md:px-0 md:py-2"
+                                        className="flex w-full items-center justify-between gap-2 rounded px-3 py-3 text-left font-semibold text-dark transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-theme_darker [@media(hover:hover)]:hover:text-theme lg:w-auto lg:px-0 lg:py-2"
                                         aria-expanded={isOpen}
                                     >
                                         <span>{title}</span>
-                                        <ChevronDown className={`h-4 w-4 transition-transform md:group-hover:rotate-180 md:group-focus-within:rotate-180 ${isOpen ? 'rotate-180 md:rotate-0' : ''}`} />
+                                        <ChevronDown className={`h-4 w-4 transition-transform lg:group-hover:rotate-180 lg:group-focus-within:rotate-180 ${isOpen ? 'rotate-180 lg:rotate-0' : ''}`} />
                                     </button>
-                                    {/* Op gsm een ingesprongen lijst met lichtere tekst onder de knop, vanaf md een zwevende kaart. */}
+                                    {/* Op gsm een ingesprongen lijst met lichtere tekst onder de knop, vanaf lg een zwevende kaart. */}
                                     <div
-                                        className={`${isOpen ? 'block' : 'hidden'} md:absolute md:left-1/2 md:top-full md:hidden md:min-w-56 md:-translate-x-1/2 md:pt-3 md:group-hover:block md:group-focus-within:block`}
+                                        className={`${isOpen ? 'block' : 'hidden'} lg:absolute lg:left-1/2 lg:top-full lg:hidden lg:min-w-56 lg:-translate-x-1/2 lg:pt-3 lg:group-hover:block lg:group-focus-within:block`}
                                     >
-                                        <div className="pb-2 pl-7 pr-3 md:rounded-lg md:border md:border-dark md:border-opacity-10 md:bg-white md:p-2 md:shadow-md">
+                                        <div className="pb-2 pl-7 pr-3 lg:rounded-lg lg:border lg:border-dark lg:border-opacity-10 lg:bg-white lg:p-2 lg:shadow-md">
                                             {subs.map((sub) => {
                                                 const { title: subTitle, href: subHref, borderTop } = sub;
 
@@ -181,7 +186,7 @@ const Header = ({ pages, alternateLangs, locales, heroBannerData }) => {
                                                         key={subTitle}
                                                         href={subHref}
                                                         onClick={closeNavigation}
-                                                        className={`block py-3 text-15 font-medium text-dark/75 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-theme_darker [@media(hover:hover)_and_(max-width:767px)]:hover:text-theme_darker md:rounded md:px-3 md:py-2 md:text-sm md:font-semibold md:text-dark md:hover:bg-theme/10 ${borderTop ? 'border-t border-dark border-opacity-10' : ''}`}
+                                                        className={`block py-3 text-15 font-medium text-dark/75 transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-theme_darker [@media(hover:hover)_and_(max-width:1023px)]:hover:text-theme_darker lg:rounded lg:px-3 lg:py-2 lg:text-sm lg:font-semibold lg:text-dark lg:hover:bg-theme/10 ${borderTop ? 'border-t border-dark border-opacity-10' : ''}`}
                                                     >
                                                         {subTitle}
                                                     </Link>
@@ -198,7 +203,7 @@ const Header = ({ pages, alternateLangs, locales, heroBannerData }) => {
                                 key={title}
                                 href={href}
                                 onClick={closeNavigation}
-                                className="rounded px-3 py-3 font-semibold text-dark transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-theme_darker [@media(hover:hover)]:hover:text-theme md:px-0 md:py-2"
+                                className="rounded px-3 py-3 font-semibold text-dark transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-theme_darker [@media(hover:hover)]:hover:text-theme lg:px-0 lg:py-2"
                             >
                                 {title}
                             </Link>
@@ -208,7 +213,7 @@ const Header = ({ pages, alternateLangs, locales, heroBannerData }) => {
                     <LanguageSwitcher mobile />
                 </div>
 
-                <div className="hidden items-center justify-end gap-4 md:flex">
+                <div className="hidden items-center justify-end gap-4 lg:flex">
                     <LanguageSwitcher />
                     {quoteLink}
                 </div>
